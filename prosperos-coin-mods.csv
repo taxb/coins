@@ -1,0 +1,265 @@
+Affix,Modifier,Borrowed from node,Ascendancy,Class,Weight,Chance in affix pool %,Mod id
+Prefix,You can apply +(2-3) Maximum Impales on targets,,,,1,0.7,AssassinCoinPrefixAdditionalMaximumImpale1
+Prefix,You can apply +(3-4) Maximum Impales on targets,,,,1,0.7,AssassinCoinPrefixAdditionalMaximumImpale2
+Prefix,(10-15)% increased Magnitude of Ailments you inflict,,,,1,0.7,AssassinCoinPrefixAilmentEffect1
+Prefix,(14-25)% increased Magnitude of Ailments you inflict,,,,1,0.7,AssassinCoinPrefixAilmentEffect2
+Prefix,"(10-16)% increased Global Armour, Evasion and Energy Shield",,,,1,0.7,AssassinCoinPrefixAllDefences1
+Prefix,"(14-25)% increased Global Armour, Evasion and Energy Shield",,,,1,0.7,AssassinCoinPrefixAllDefences2
+Prefix,(15-25)% increased Damage with Ambushing Skills,,,,1,0.7,AssassinCoinPrefixAmbushDamage1
+Prefix,(20-35)% increased Damage with Ambushing Skills,,,,1,0.7,AssassinCoinPrefixAmbushDamage2
+Prefix,(6-10)% increased Area of Effect,,,,1,0.7,AssassinCoinPrefixAreaOfEffect1
+Prefix,(8-12)% increased Area of Effect,,,,1,0.7,AssassinCoinPrefixAreaOfEffect2
+Prefix,(15-20)% increased Attack Damage,,,,1,0.7,AssassinCoinPrefixAttackDamage1
+Prefix,(18-30)% increased Attack Damage,,,,1,0.7,AssassinCoinPrefixAttackDamage2
+Prefix,(15-25)% increased Life and Mana Recovery from Flasks,,,,1,0.7,AssassinCoinPrefixBeltFlaskRecovery1
+Prefix,(20-35)% increased Life and Mana Recovery from Flasks,,,,1,0.7,AssassinCoinPrefixBeltFlaskRecovery2
+Prefix,(15-20)% increased Blind Effect,,,,1,0.7,AssassinCoinPrefixBlindEffect1
+Prefix,(18-30)% increased Blind Effect,,,,1,0.7,AssassinCoinPrefixBlindEffect2
+Prefix,(13-21)% increased Chaos Damage,,,,1,0.7,AssassinCoinPrefixChaosDamage1
+Prefix,(19-31)% increased Chaos Damage,,,,1,0.7,AssassinCoinPrefixChaosDamage2
+Prefix,+(3-7)% to Chaos Resistance,,,,1,0.7,AssassinCoinPrefixChaosResistance1
+Prefix,+(7-11)% to Chaos Resistance,,,,1,0.7,AssassinCoinPrefixChaosResistance2
+Prefix,+(6-10)% to Cold Resistance,,,,1,0.7,AssassinCoinPrefixColdResistance1
+Prefix,+(8-15)% to Cold Resistance,,,,1,0.7,AssassinCoinPrefixColdResistance2
+Prefix,(6-12)% increased Critical Hit Chance,,,,1,0.7,AssassinCoinPrefixCriticalStrikeChance1
+Prefix,(10-20)% increased Critical Hit Chance,,,,1,0.7,AssassinCoinPrefixCriticalStrikeChance2
+Prefix,(12-20)% increased Critical Damage Bonus,,,,1,0.7,AssassinCoinPrefixCriticalStrikeMultiplier1
+Prefix,(18-28)% increased Critical Damage Bonus,,,,1,0.7,AssassinCoinPrefixCriticalStrikeMultiplier2
+Prefix,(6-8)% increased Curse Magnitudes,,,,1,0.7,AssassinCoinPrefixCurseEffect1
+Prefix,(8-10)% increased Curse Magnitudes,,,,1,0.7,AssassinCoinPrefixCurseEffect2
+Prefix,(15-25)% increased Damage with Hits against Rare and Unique Enemies,,,,1,0.7,AssassinCoinPrefixDamageVsRareOrUnique1
+Prefix,(20-30)% increased Damage with Hits against Rare and Unique Enemies,,,,1,0.7,AssassinCoinPrefixDamageVsRareOrUnique2
+Prefix,(15-25)% increased damage with Shades,,,,1,0.7,AssassinCoinPrefixDamageWithShades1
+Prefix,(20-35)% increased damage with Shades,,,,1,0.7,AssassinCoinPrefixDamageWithShades2
+Prefix,Gain (4-6)% of Damage as Extra Cold Damage,,,,1,0.7,AssassinCoinPrefixDamageasExtraCold1
+Prefix,Gain (5-8)% of Damage as Extra Cold Damage,,,,1,0.7,AssassinCoinPrefixDamageasExtraCold2
+Prefix,Gain (4-6)% of Damage as Extra Fire Damage,,,,1,0.7,AssassinCoinPrefixDamageasExtraFire1
+Prefix,Gain (5-8)% of Damage as Extra Fire Damage,,,,1,0.7,AssassinCoinPrefixDamageasExtraFire2
+Prefix,Gain (4-6)% of Damage as Extra Lightning Damage,,,,1,0.7,AssassinCoinPrefixDamageasExtraLightning1
+Prefix,Gain (5-8)% of Damage as Extra Lightning Damage,,,,1,0.7,AssassinCoinPrefixDamageasExtraLightning2
+Prefix,(10-15)% increased Duration of Damaging Ailments on Enemies,,,,1,0.7,AssassinCoinPrefixDamagingAilmentDuration1
+Prefix,(14-25)% increased Duration of Damaging Ailments on Enemies,,,,1,0.7,AssassinCoinPrefixDamagingAilmentDuration2
+Prefix,+(10-20) to Dexterity,,,,1,0.7,AssassinCoinPrefixDexterity1
+Prefix,+(15-25) to Dexterity,,,,1,0.7,AssassinCoinPrefixDexterity2
+Prefix,(15-25)% increased Electrocute Buildup,,,,1,0.7,AssassinCoinPrefixElectrocuteDamageIncrease1
+Prefix,(20-35)% increased Electrocute Buildup,,,,1,0.7,AssassinCoinPrefixElectrocuteDamageIncrease2
+Prefix,(5-10)% increased Electrocution Duration,,,,1,0.7,AssassinCoinPrefixElectrocuteDuration1
+Prefix,(8-12)% increased Electrocution Duration,,,,1,0.7,AssassinCoinPrefixElectrocuteDuration2
+Prefix,(15-20)% increased Elemental Damage,,,,1,0.7,AssassinCoinPrefixElementalDamagePercent1
+Prefix,(18-30)% increased Elemental Damage,,,,1,0.7,AssassinCoinPrefixElementalDamagePercent2
+Prefix,Damage Penetrates (6-10)% Elemental Resistances,,,,1,0.7,AssassinCoinPrefixElementalPenetration1
+Prefix,Damage Penetrates (9-15)% Elemental Resistances,,,,1,0.7,AssassinCoinPrefixElementalPenetration2
+Prefix,Meta Skills gain (8-15)% increased Energy,,,,1,0.7,AssassinCoinPrefixEnergyGeneration1
+Prefix,Meta Skills gain (12-20)% increased Energy,,,,1,0.7,AssassinCoinPrefixEnergyGeneration2
+Prefix,(6-10)% faster start of Energy Shield Recharge,,,,1,0.7,AssassinCoinPrefixEnergyShieldDelay1
+Prefix,(9-14)% faster start of Energy Shield Recharge,,,,1,0.7,AssassinCoinPrefixEnergyShieldDelay2
+Prefix,Gain Deflection Rating equal to (8-15)% of Evasion Rating,,,,1,0.7,AssassinCoinPrefixEvasionAppliesToDeflection1
+Prefix,Gain Deflection Rating equal to (12-18)% of Evasion Rating,,,,1,0.7,AssassinCoinPrefixEvasionAppliesToDeflection2
+Prefix,Empowered Attacks deal (15-25)% increased Damage,,,,1,0.7,AssassinCoinPrefixExertedAttackDamage1
+Prefix,Empowered Attacks deal (20-30)% increased Damage,,,,1,0.7,AssassinCoinPrefixExertedAttackDamage2
+Prefix,Damaging Ailments deal damage (5-10)% faster,,,,1,0.7,AssassinCoinPrefixFasterAilmentDamageForJewel1
+Prefix,Damaging Ailments deal damage (8-15)% faster,,,,1,0.7,AssassinCoinPrefixFasterAilmentDamageForJewel2
+Prefix,+(6-10)% to Fire Resistance,,,,1,0.7,AssassinCoinPrefixFireResistance1
+Prefix,+(8-15)% to Fire Resistance,,,,1,0.7,AssassinCoinPrefixFireResistance2
+Prefix,(15-25)% increased Freeze Buildup,,,,1,0.7,AssassinCoinPrefixFreezeDamageIncrease1
+Prefix,(20-35)% increased Freeze Buildup,,,,1,0.7,AssassinCoinPrefixFreezeDamageIncrease2
+Prefix,(5-10)% increased Freeze Duration on Enemies,,,,1,0.7,AssassinCoinPrefixFreezeDuration1
+Prefix,(8-12)% increased Freeze Duration on Enemies,,,,1,0.7,AssassinCoinPrefixFreezeDuration2
+Prefix,(10-12)% increased Cooldown Recovery Rate,,,,1,0.7,AssassinCoinPrefixGlobalCooldownRecovery1
+Prefix,(12-15)% increased Cooldown Recovery Rate,,,,1,0.7,AssassinCoinPrefixGlobalCooldownRecovery2
+Prefix,(15-20)% increased maximum Energy Shield,,,,1,0.7,AssassinCoinPrefixGlobalEnergyShieldPercent1
+Prefix,(18-30)% increased maximum Energy Shield,,,,1,0.7,AssassinCoinPrefixGlobalEnergyShieldPercent2
+Prefix,(15-20)% increased Evasion Rating,,,,1,0.7,AssassinCoinPrefixGlobalEvasionRatingPercent1
+Prefix,(18-30)% increased Evasion Rating,,,,1,0.7,AssassinCoinPrefixGlobalEvasionRatingPercent2
+Prefix,(15-25)% increased Glory generation,,,,1,0.7,AssassinCoinPrefixGloryGeneration1
+Prefix,(20-35)% increased Glory generation,,,,1,0.7,AssassinCoinPrefixGloryGeneration2
+Prefix,(12-18)% increased Impale Magnitude,,,,1,0.7,AssassinCoinPrefixImpaleEffect1
+Prefix,(16-25)% increased Impale Magnitude,,,,1,0.7,AssassinCoinPrefixImpaleEffect2
+Prefix,(12-15)% Surpassing chance to extract an additional Impale,,,,1,0.7,AssassinCoinPrefixImpaleSurpassingChanceExtraction1
+Prefix,(15-25)% Surpassing chance to extract an additional Impale,,,,1,0.7,AssassinCoinPrefixImpaleSurpassingChanceExtraction2
+Prefix,(15-25)% increased Accuracy Rating,,,,1,0.7,AssassinCoinPrefixIncreasedAccuracyPercent1
+Prefix,(20-35)% increased Accuracy Rating,,,,1,0.7,AssassinCoinPrefixIncreasedAccuracyPercent2
+Prefix,(15-25)% increased Elemental Ailment Threshold,,,,1,0.7,AssassinCoinPrefixIncreasedAilmentThreshold1
+Prefix,(20-40)% increased Elemental Ailment Threshold,,,,1,0.7,AssassinCoinPrefixIncreasedAilmentThreshold2
+Prefix,(5-10)% increased Block chance,,,,1,0.7,AssassinCoinPrefixIncreasedBlockChance1
+Prefix,(8-15)% increased Block chance,,,,1,0.7,AssassinCoinPrefixIncreasedBlockChance2
+Prefix,(15-25)% increased Stun Threshold,,,,1,0.7,AssassinCoinPrefixIncreasedStunThreshold1
+Prefix,(20-40)% increased Stun Threshold,,,,1,0.7,AssassinCoinPrefixIncreasedStunThreshold2
+Prefix,+(10-20) to Intelligence,,,,1,0.7,AssassinCoinPrefixIntelligence1
+Prefix,+(15-25) to Intelligence,,,,1,0.7,AssassinCoinPrefixIntelligence2
+Prefix,(10-15)% increased amount of Life Leeched,,,,1,0.7,AssassinCoinPrefixLifeLeechAmount1
+Prefix,(14-20)% increased amount of Life Leeched,,,,1,0.7,AssassinCoinPrefixLifeLeechAmount2
+Prefix,(4-8)% of Damage taken Recouped as Life,,,,1,0.7,AssassinCoinPrefixLifeRecoupForJewel1
+Prefix,(7-12)% of Damage taken Recouped as Life,,,,1,0.7,AssassinCoinPrefixLifeRecoupForJewel2
+Prefix,(10-15)% increased Life Regeneration rate,,,,1,0.7,AssassinCoinPrefixLifeRegenerationRate1
+Prefix,(13-19)% increased Life Regeneration rate,,,,1,0.7,AssassinCoinPrefixLifeRegenerationRate2
+Prefix,+(6-10)% to Lightning Resistance,,,,1,0.7,AssassinCoinPrefixLightningResistance1
+Prefix,+(8-15)% to Lightning Resistance,,,,1,0.7,AssassinCoinPrefixLightningResistance2
+Prefix,(10-15)% increased Mana Cost Efficiency,,,,1,0.7,AssassinCoinPrefixManaCostEfficiency1
+Prefix,(14-20)% increased Mana Cost Efficiency,,,,1,0.7,AssassinCoinPrefixManaCostEfficiency2
+Prefix,(10-15)% increased Mana Regeneration Rate,,,,1,0.7,AssassinCoinPrefixManaRegeneration1
+Prefix,(13-19)% increased Mana Regeneration Rate,,,,1,0.7,AssassinCoinPrefixManaRegeneration2
+Prefix,(15-25)% increased Effect of your Mark Skills,,,,1,0.7,AssassinCoinPrefixMarkEffect1
+Prefix,(20-35)% increased Effect of your Mark Skills,,,,1,0.7,AssassinCoinPrefixMarkEffect2
+Prefix,+(3-5) to Maximum Darkness,,,,1,0.7,AssassinCoinPrefixMaximumDarkness1
+Prefix,+(4-7) to Maximum Darkness,,,,1,0.7,AssassinCoinPrefixMaximumDarkness2
+Prefix,(3-5)% increased maximum Life,,,,1,0.7,AssassinCoinPrefixMaximumLifeIncreasePercent1
+Prefix,(4-7)% increased maximum Life,,,,1,0.7,AssassinCoinPrefixMaximumLifeIncreasePercent2
+Prefix,Recover (1-2)% of maximum Life on Kill,,,,1,0.7,AssassinCoinPrefixMaximumLifeOnKillPercent1
+Prefix,Recover (2-3)% of maximum Life on Kill,,,,1,0.7,AssassinCoinPrefixMaximumLifeOnKillPercent2
+Prefix,(3-5)% increased maximum Mana,,,,1,0.7,AssassinCoinPrefixMaximumManaIncreasePercent1
+Prefix,(4-7)% increased maximum Mana,,,,1,0.7,AssassinCoinPrefixMaximumManaIncreasePercent2
+Prefix,Recover (1-2)% of maximum Mana on Kill,,,,1,0.7,AssassinCoinPrefixMaximumManaOnKillPercent1
+Prefix,Recover (2-3)% of maximum Mana on Kill,,,,1,0.7,AssassinCoinPrefixMaximumManaOnKillPercent2
+Prefix,(4-5)% increased Movement Speed while in Stealth,,,,1,0.7,AssassinCoinPrefixMovementSpeedWhileStealth1
+Prefix,(5-7)% increased Movement Speed while in Stealth,,,,1,0.7,AssassinCoinPrefixMovementSpeedWhileStealth2
+Prefix,(2-4)% increased Movement Speed,,,,1,0.7,AssassinCoinPrefixMovementVelocity1
+Prefix,(4-6)% increased Movement Speed,,,,1,0.7,AssassinCoinPrefixMovementVelocity2
+Prefix,(15-20)% increased Global Physical Damage,,,,1,0.7,AssassinCoinPrefixPhysicalDamagePercent1
+Prefix,(18-30)% increased Global Physical Damage,,,,1,0.7,AssassinCoinPrefixPhysicalDamagePercent2
+Prefix,(15-25)% increased Pin Buildup,,,,1,0.7,AssassinCoinPrefixPinBuildup1
+Prefix,(20-35)% increased Pin Buildup,,,,1,0.7,AssassinCoinPrefixPinBuildup2
+Prefix,(5-10)% increased Pin Duration,,,,1,0.7,AssassinCoinPrefixPinDuration1
+Prefix,(8-12)% increased Pin Duration,,,,1,0.7,AssassinCoinPrefixPinDuration2
+Prefix,(12-18)% increased Projectile Speed,,,,1,0.7,AssassinCoinPrefixProjectileSpeed1
+Prefix,(15-22)% increased Projectile Speed,,,,1,0.7,AssassinCoinPrefixProjectileSpeed2
+Prefix,Remnants you create have (10-15)% increased effect,,,,1,0.7,AssassinCoinPrefixRemnantEffect1
+Prefix,Remnants you create have (13-18)% increased effect,,,,1,0.7,AssassinCoinPrefixRemnantEffect2
+Prefix,Remnants can be collected from (15-25)% further away,,,,1,0.7,AssassinCoinPrefixRemnantPickupRadiusIncrease1
+Prefix,Remnants can be collected from (22-35)% further away,,,,1,0.7,AssassinCoinPrefixRemnantPickupRadiusIncrease2
+Prefix,(15-25)% increased Shade duration,,,,1,0.7,AssassinCoinPrefixShadeDuration1
+Prefix,(20-35)% increased Shade duration,,,,1,0.7,AssassinCoinPrefixShadeDuration2
+Prefix,Shades have (15-25)% increased maximum Life,,,,1,0.7,AssassinCoinPrefixShadeLife1
+Prefix,Shades have (20-35)% increased maximum Life,,,,1,0.7,AssassinCoinPrefixShadeLife2
+Prefix,(8-15)% increased Skill Effect Duration,,,,1,0.7,AssassinCoinPrefixSkillEffectDuration1
+Prefix,(12-20)% increased Skill Effect Duration,,,,1,0.7,AssassinCoinPrefixSkillEffectDuration2
+Prefix,+(10-20) to Strength,,,,1,0.7,AssassinCoinPrefixStrength1
+Prefix,+(15-25) to Strength,,,,1,0.7,AssassinCoinPrefixStrength2
+Prefix,(15-25)% increased Stun Buildup,,,,1,0.7,AssassinCoinPrefixStunDamageIncrease1
+Prefix,(20-35)% increased Stun Buildup,,,,1,0.7,AssassinCoinPrefixStunDamageIncrease2
+Prefix,(15-25)% increased Warcry Speed,,,,1,0.7,AssassinCoinPrefixWarcrySpeed1
+Prefix,(20-40)% increased Warcry Speed,,,,1,0.7,AssassinCoinPrefixWarcrySpeed2
+Prefix,(10-15)% increased Withered Magnitude,,,,1,0.7,AssassinCoinPrefixWitheredEffect1
+Prefix,(14-25)% increased Withered Magnitude,,,,1,0.7,AssassinCoinPrefixWitheredEffect2
+Suffix,(18-30)% of Cold Damage from Hits taken as Fire Damage,Altered Flesh,Infernalist,Witch,1,1.03,AssassinCoinAlteredFleshColdToFire1
+Suffix,(18-30)% of Lightning Damage from Hits taken as Fire Damage,Altered Flesh,Infernalist,Witch,1,1.03,AssassinCoinAlteredFleshLightningToFire1
+Suffix,(6-10)% of Physical Damage from Hits taken as Fire Damage,Altered Flesh,Infernalist,Witch,1,1.03,AssassinCoinAlteredFleshPhysToFire1
+Suffix,Enemies in your Presence are Slowed by 10%,Apex of the Moment,Chronomancer,Sorceress,1,1.03,AssassinCoinApexoftheMoment1
+Suffix,(20-30)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge,Avidity,Deadeye,Ranger,1,1.03,AssassinCoinAvidiy1
+Suffix,(80-100)% of Mana Recovery from Flasks also applies to Life,Azmeri Brew,Amazon,Huntress,1,1.03,AssassinCoinAzmeriBrew1
+Suffix,(40-50)% of Life Recovery from Flasks also applies to Mana,Azmeri Brew,Amazon,Huntress,1,1.03,AssassinCoinAzmeriBrew2
+Suffix,Hits have (35-50)% chance to ignore Enemy Monster Physical Damage Reduction,,Coin-only,,1,1.03,AssassinCoinBackStabs1
+Suffix,Apply (2-3) Critical Weakness to Enemies when Consuming a Mark on them,Bullseye,Deadeye,Ranger,1,1.03,AssassinCoinBullseye1
+Suffix,(25-30)% increased Effect of your Mark Skills,Called Shots,Deadeye,Ranger,1,1.03,AssassinCoinCalledShots1
+Suffix,Companions gain added Attack damage equal to (20-25)% of your main hand Weapon's damage,,Coin-only,,1,1.03,AssassinCoinCathasBalance1
+Suffix,Gain additional maximum Life equal to (15-30)% of the Item Energy Shield on Equipped Body Armour,Crimson Power,Blood Mage,Witch,1,1.03,AssassinCoinCrimsonPower1
+Suffix,Deflecting grants a Frenzy Charge if you haven't Deflected Recently,Defensive Styles,Master at Arms,Duelist,1,1.03,AssassinCoinDefensiveStyles1
+Suffix,+(40-50)% Surpassing chance to fire an additional Projectile,Endless Munitions,Deadeye,Ranger,1,1.03,AssassinCoinEndlessMunitions1
+Suffix,(60-80)% increased Flask Effect Duration,Enduring Elixirs,Pathfinder,Ranger,1,1.03,AssassinCoinEnduringElixers1
+Suffix,"Projectiles deal (7-10)% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres",Far Shot,Passive tree,Notable,1,1.03,AssassinCoinFarShot1
+Suffix,"Gain 10% increased Critical Hit Chance each second, up to 40%. This Critical Hit Chance is lost whenever you Critically Hit",Forced Outcome,Oracle,Druid,1,1.03,AssassinCoinForcedOutcome1
+Suffix,(8-10)% increased Effect of Arcane Surge on you per ten percent missing Mana,Force of Will,Stormweaver,Sorceress,1,1.03,AssassinCoinForceofWill1
+Suffix,Ignites you inflict spread to other Enemies that / stay within 1.5 metres for 0.5 seconds,From the Ashes,Master at Arms,Duelist,1,1.03,AssassinCoinFromtheAshes1
+Suffix,+(6-10) to Maximum Rage,Furious Wellspring,Shaman,Druid,1,1.03,AssassinCoinFuriousWellspring1
+Suffix,Gain 1 Tailwind when you enter Stealth,Gathering Winds,Deadeye,Ranger,1,1.03,AssassinCoinGatheringWinds1
+Suffix,"(6-10)% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead",Grasping Wounds,Blood Mage,Witch,1,1.03,AssassinCoinGraspingWounds1
+Suffix,(15-30)% of Damage is taken from Mana before Life,Harmony Within,Oracle,Druid,1,1.03,AssassinCoinHarmonyWithin1
+Suffix,(1-2)% increased Reservation Efficiency of Skills per Idol in your Equipment,Idolatry,Spirit Walker,Huntress,1,1.03,AssassinCoinIdolatry1
+Suffix,Companions deal (6-8)% increased damage per Idol in your Equipment,Idolatry,Spirit Walker,Huntress,1,1.03,AssassinCoinIdolatry2
+Suffix,Curse Skills have 100% increased Skill Effect Duration,Incessant Cacophony,Lich,Witch,1,1.03,AssassinCoinIncessantCacophony1
+Suffix,Has 1 Charm Slot,Intricate Sigils,Ritualist,Huntress,1,1.03,AssassinCoinIntricateSigils1
+Suffix,Minions cause (50-100)% increased Stun Buildup,Kelari's Judgement,Disciple of Varashta,Sorceress,1,1.03,AssassinCoinKelarisJudgement1
+Suffix,(25-35)% increased Blind Effect,Kelari's Malediction,Disciple of Varashta,Sorceress,1,1.03,AssassinCoinKelarisMalediction1
+Suffix,Skills which require Glory generate 3 Glory every 2 seconds,Lead the Crusade,Knight,Duelist,1,1.03,AssassinCoinLeadTheCrusade1
+Suffix,+(4-5) to Maximum Darkness,,Coin-only,,1,1.03,AssassinCoinLurkInTheShadows1
+Suffix,+1 to Limit for Cold Skills,,Coin-only,,1,1.03,AssassinCoinMuliplyingSquallsColdLimit1
+Suffix,+1 to Limit for Fire Skills,,Coin-only,,1,1.03,AssassinCoinMuliplyingSquallsFireLimit1
+Suffix,+1 to Limit for Lightning Skills,,Coin-only,,1,1.03,AssassinCoinMuliplyingSquallsLightningLimit1
+Suffix,(10-12)% increased bonuses gained from Equipped Rings and Amulets,Mystic Attunement,Ritualist,Huntress,1,1.03,AssassinCoinMysticAttunement1
+Suffix,Flasks gain 1 charges per Second,Navira's Oasis,Disciple of Varashta,Sorceress,1,1.03,AssassinCoinNavirasOasis1
+Suffix,(16-25)% increased Energy Shield Recovery rate,Navira's Well,Disciple of Varashta,Sorceress,1,1.03,AssassinCoinNavirasWell1
+Suffix,Cascadable Spells have (12-15)% chance to Echo,Now and Again,Chronomancer,Sorceress,1,1.03,AssassinCoinNowandAgainEcho1
+Suffix,Cascadable Spells have (8-10)% chance to Echo / Repeatable Spells have (8-10)% chance to Repeat an additional time,Now and Again,Chronomancer,Sorceress,1,1.03,AssassinCoinNowandAgainRepeat1
+Suffix,Enemies take (4-5)% increased Cold Damage for each time you have Consumed Freeze from them in the past 8 seconds,One with Winter,Master at Arms,Duelist,1,1.03,AssassinCoinOnewithWinter1
+Suffix,Targets can be affected by +1 of your Poisons at the same time / 20% less Poison Duration,Overwhelming Toxicity,Pathfinder,Ranger,1,1.03,AssassinCoinOverwhelmingToxicity1
+Suffix,Attacks using your Weapons have Added Physical Damage equal / to (8-11)% of the Accuracy Rating on the Weapon,Penetrate,Amazon,Huntress,1,1.03,AssassinCoinPenetrate1
+Suffix,"Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach (7-10)% after 7 metres",Point Blank,Passive tree,Notable,1,1.03,AssassinCoinPointBlank1
+Suffix,Spells which do not already consume Power Charges consume a Power Charge if able to deal (10-15)% more Damage,Price of Power,Lich,Witch,1,1.03,AssassinCoinPriceofPower1
+Suffix,Non-Channelling Spells Gain 1% of Damage as extra Fire damage for each 100 current Mana you have / Non-Channelling Spells cost an additional 0.02% of your maximum Mana,Pyromantic Pact,Infernalist,Witch,1,1.03,AssassinCoinPyromanticPact1
+Suffix,Adapt to the highest Elemental Damage Type of each Hit you take / (4-5)% less Damage taken of each Elemental Damage Type per matching Adaptation,Reactive Growth,Shaman,Druid,1,1.03,AssassinCoinReactiveGrowth1
+Suffix,(30-50)% chance when collecting an Elemental Infusion to gain another different Elemental Infusion,Refracted Infusion,Stormweaver,Sorceress,1,1.03,AssassinCoinRefractedInfusion1
+Suffix,(25-40)% reduced Slowing Potency of Debuffs on You,Relentless Pursuit,Pathfinder,Ranger,1,1.03,AssassinCoinRelentlessPursuit1
+Suffix,Gain Guard for 4 seconds equal to (10-12)% of Damage Blocked,Righteous Bastion,Knight,Duelist,1,1.03,AssassinCoinRighteousBastion1
+Suffix,(10-15)% reduced Movement Speed Penalty from using Skills while moving,Running Assault,Pathfinder,Ranger,1,1.03,AssassinCoinRunningAssault1
+Suffix,"Cursed Enemies killed by you, or by Allies in your Presence, have a 6% chance to explode, dealing a quarter of their maximum Life as Chaos damage",Rupture the Soul,Lich,Witch,1,1.03,AssassinCoinRupturetheSoul1
+Suffix,+(12-18) to Spirit for each of your empty Charm slots,Sacred Flow,Shaman,Druid,1,1.03,AssassinCoinSacredFlow1
+Suffix,(15-20)% of your current Energy Shield is added to your Armour for / determining your Physical Damage Reduction from Armour,Sacred Rituals,Disciple of Varashta,Sorceress,1,1.03,AssassinCoinSacredRituals1
+Suffix,(30-50)% of Skill Mana Costs Converted to Life Costs,Sanguimancy,Blood Mage,Witch,1,1.03,AssassinCoinSanguimancy1
+Suffix,50% increased amount of Life Leeched / Leech Life 30% slower,Sanguine Tides,Blood Mage,Witch,1,1.03,AssassinCoinSanguineTides1
+Suffix,+1 to Shade Limit,,Coin-only,,1,1.03,AssassinCoinShademaster1
+Suffix,Physical Damage from Hits also Contributes to Shock Chance,Shaper of Storms,Stormweaver,Sorceress,1,1.03,AssassinCoinShaperofStorms1
+Suffix,Physical Damage from Hits also Contributes to Chill Magnitude,Shaper of Winter,Stormweaver,Sorceress,1,1.03,AssassinCoinShaperofWinter1
+Suffix,Gain Deflection Rating equal to (10-15)% of Evasion Rating / (8-12)% faster start of Energy Shield Recharge,,Coin-only,,1,1.03,AssassinCoinSlinkAway1
+Suffix,(12-18)% of Damage taken bypasses Energy Shield,Soulless Form,Lich,Witch,1,1.03,AssassinCoinSoullessFormDamageBypassEnergyShield1
+Suffix,Regenerate Mana equal to 0.3% of maximum Life per second,Soulless Form,Lich,Witch,1,1.03,AssassinCoinSoullessFormManaRecoveryBasedOnLife1
+Suffix,Remnants you create have (40-50)% increased effect,Storm's Recollection,Stormweaver,Sorceress,1,1.03,AssassinCoinStormsRecollectionRemnantEffect1
+Suffix,Remnants can be collected from 50% further away / Remnants you create have (20-30)% increased effect,Storm's Recollection,Stormweaver,Sorceress,1,1.03,AssassinCoinStormsRecollectionRemnantReach1
+Suffix,+(1.5-3)% to Spell Critical Hit Chance / Maximum base Critical Hit Chance for Spells is 15%,Sunder the Flesh,Blood Mage,Witch,1,1.03,AssassinCoinSundertheFlesh1
+Suffix,(15-20)% of Evasion Rating also grants Elemental Damage reduction,Sustainable Practices,Pathfinder,Ranger,1,1.03,AssassinCoinSustainablePractices1
+Suffix,-0.3 seconds to base Energy Shield Recharge delay,The Fourth Teaching,Disciple of Varashta,Sorceress,1,1.03,AssassinCoinTheFourthTeachingBaseRechargeTime1
+Suffix,(14-20)% more Energy Shield Recharge Rate while on Low Energy Shield,The Fourth Teaching,Disciple of Varashta,Sorceress,1,1.03,AssassinCoinTheFourthTeachingRechargeRate1
+Suffix,Lightning damage from Hits does not Contribute to Shock Chance / Lightning damage from Hits Contributes to Electrocution Buildup,The Storm Lord,Master at Arms,Duelist,1,1.03,AssassinCoinTheStormLord1
+Suffix,Benefits from consuming Frenzy Charges for your Skills have (15-20)% chance to be doubled,Thrilling Chase,Deadeye,Ranger,1,1.03,AssassinCoinThrillingChase1
+Suffix,Gain (10-15)% of Physical Damage as Extra Damage of a random Element,Turning of the Seasons,Shaman,Druid,1,1.03,AssassinCoinTurningoftheSeasonsDamageAsRandomElement1
+Suffix,Gain 10% of Physical Damage as Extra Damage of a random Element / (10-20)% increased Exposure Effect,Turning of the Seasons,Shaman,Druid,1,1.03,AssassinCoinTurningoftheSeasonsExposure1
+Suffix,+1 to maximum number of Summoned Totems / (20-50)% increased Cost Efficiency of Skills used by Totems,,Coin-only,,1,1.03,AssassinCoinUnnammedHeartwoodCombined1
+Suffix,+1 to maximum number of Summoned Totems,,Coin-only,,1,1.03,AssassinCoinUnnammedHeartwoodMaximumTotem1
+Suffix,(50-100)% increased Mana Cost Efficiency of Skills used by Totems,,Coin-only,,1,1.03,AssassinCoinUnnammedHeartwoodTotemCostEfficiency1
+Suffix,(30-50)% of Elemental Damage is taken from Mana before Life,Varashta's Intuition,Disciple of Varashta,Sorceress,1,1.03,AssassinCoinVarashtasIntuition1
+Suffix,(5-7.5)% of Spell Damage Leeched as Life,Vitality Siphon,Blood Mage,Witch,1,1.03,AssassinCoinVitalitySiphon1
+Suffix,Repeatable Attacks have (10-15)% chance to Repeat an additional time,Weapon Mastery: Bombardment,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryBombardment1
+Suffix,Projectiles have (30-50)% additional chance to Chain,Weapon Mastery: Bombardment,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryBombardment2
+Suffix,+(8-10)% to Block chance,Weapon Mastery: Consideration,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryConsideration1
+Suffix,8% increased Spirit,Weapon Mastery: Consideration,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryConsideration2
+Suffix,Fissures Branch an additional time,Weapon Mastery: Consideration,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryConsideration3
+Suffix,(15-20)% of Blood Loss on enemies Leeched as Life on Killing Blow,Weapon Mastery: Conviction,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryConviction1
+Suffix,Physical Damage with Hits is Lucky,Weapon Mastery: Conviction,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryConviction2
+Suffix,Final Strikes can be performed twice in succession,Weapon Mastery: Conviction,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryConviction3
+Suffix,Intimidate enemies in your Presence on kill,Weapon Mastery: Determination,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryDetermination1
+Suffix,Parried Debuff lasts for an additional +1 second,Weapon Mastery: Determination,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryDetermination2
+Suffix,Hits with Empowered Attacks Impale,Weapon Mastery: Malice,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryMalice1
+Suffix,Ambushing Hits inflict Corrupted Blood equal to (15-25)% of Damage,Weapon Mastery: Malice,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryMalice2
+Suffix,(15-20)% more Ignite duration,Weapon Mastery: Pinpoint,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryPinpoint1
+Suffix,(15-20)% increased Cooldown Recovery Rate,Weapon Mastery: Pinpoint,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryPinpoint2
+Suffix,Strikes deal Splash Damage,Weapon Mastery: Ruin,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryRuin1
+Suffix,Generate 1 Glory when you kill an enemy,Weapon Mastery: Ruin,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryRuin2
+Suffix,Warcries Empower an additional Attack,Weapon Mastery: Ruin,Master at Arms,Duelist,1,1.03,AssassinCoinWeaponMasteryRuin3
+Suffix,Targets Cursed by you have (50-100)% reduced Life Regeneration Rate,Whispers of the Flesh,Blood Mage,Witch,1,1.03,AssassinCoinWhispersoftheFlesh1
+Suffix,(5-6)% increased Life Recovery rate per 5% missing Unreserved Life,Wildwood Persistence,Ritualist,Huntress,1,1.03,AssassinCoinWildwoodPersistence1
+Suffix,Corrupted Blood cannot be inflicted on you,Wildwood Persistence,Ritualist,Huntress,1,1.03,AssassinCoinWildwoodPersistence2
+Suffix,Consume all Power Charges when you enter Stealth to gain equivalent Reaper's Touch,,Coin-only,,1,1.03,AssasssinCoinReaper1
+Suffix,5% of Physical Damage taken as Fire Damage / 5% of Physical Damage taken as Lightning Damage / 5% of Physical Damage taken as Cold Damage / Adaptations have a duration of 5 seconds / Double Adaptation Effect,Avatar of Evolution,Shaman,Druid,0,not a natural roll,AssassinCoinAvatarofEvolution1
+Suffix,"Grants Skill: Kelari, the Tainted Sands",Barya of Kelari,Disciple of Varashta,Sorceress,0,not a natural roll,AssassinCoinBaryaofKelari1
+Suffix,"Grants Skill: Navira, the Last Mirage",Barya of Navira,Disciple of Varashta,Sorceress,0,not a natural roll,AssassinCoinBaryaofNavira1
+Suffix,"Grants Skill: Ruzhan, the Blazing Sword",Barya of Ruzhan,Disciple of Varashta,Sorceress,0,not a natural roll,AssassinCoinBaryaofRhuzan1
+Suffix,Reserves 33% of Life / +1 to Maximum Mana per 6 Maximum Life,Beidat's Gaze,Infernalist,Witch,0,not a natural roll,AssassinCoinBeidatsGaze1
+Suffix,Reserves 33% of Life / +1 to Maximum Energy Shield per 8 Maximum Life,Beidat's Hand,Infernalist,Witch,0,not a natural roll,AssassinCoinBeidatsHand1
+Suffix,Reserves 33% of Life / +1 to Maximum Spirit per 25 Maximum Life,Beidat's Will,Infernalist,Witch,0,not a natural roll,AssassinCoinBeidatsWill1
+Suffix,1% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Mana,Blackened Heart,Lich,Witch,0,not a natural roll,AssassinCoinBlackenedHeart1
+Suffix,Grants Brew Concoction,Brew Concoction,Pathfinder,Ranger,0,not a natural roll,AssassinCoinBrewConcoction1
+Suffix,Can Socket a non-Unique Basic Jewel into the Phylactery / 100% increased Effect of bonuses gained from Socketed Jewel / 50% more Mana Cost of Skills if you have no Energy Shield,Crystalline Phylactery,Lich,Witch,0,not a natural roll,AssassinCoinCrystallinePhylactory1
+Suffix,Every 2 Rage also grants 1% more Spell damage,Druidic Champion,Shaman,Druid,0,not a natural roll,AssassinCoinDruidicChampion1
+Suffix,Your Life cannot change while you have Energy Shield,Eternal Life,Lich,Witch,0,not a natural roll,AssassinCoinEternalLife1
+Suffix,Targets can be affected by two of your Chills at the same time / Your Chills can Slow targets by up to a maximum of 35% / 25% less Magnitude of Chill you inflict,Heavy Snows,Stormweaver,Sorceress,0,not a natural roll,AssassinCoinHeavySnows1
+Suffix,Grants Skill: Navira's Fracturing,Navira's Fracturing,Disciple of Varashta,Sorceress,0,not a natural roll,AssassinCoinNavirasFracturing1
+Suffix,"While you are not on Low Mana, you and Allies in your Presence have Unholy Might / Lose 5% of maximum Mana per Second",Necromantic Conduit,Lich,Witch,0,not a natural roll,AssassinCoinNecromanticConduit1
+Suffix,Grants Sands of Time,Quicksand Hourglass,Chronomancer,Sorceress,0,not a natural roll,AssassinCoinQuicksandHourglass1
+Suffix,Grants Skill: Ruzhan's Reckoning,Ruzhan's Reckoning,Disciple of Varashta,Sorceress,0,not a natural roll,AssassinCoinRhuzansReckoning1
+Suffix,Effect text is not in the game files,Rhuzan's Trap,Disciple of Varashta,Sorceress (inferred),0,not a natural roll,AssassinCoinRhuzansTrap1
+Suffix,Targets can be affected by two of your Shocks at the same time / 25% less Magnitude of Shock you inflict,Strike Twice,Stormweaver,Sorceress,0,not a natural roll,AssassinCoinStrikeTwice1
+Suffix,Enemy Critical Hit Chance against you is Unlucky / Damage of Enemies Hitting you is Unlucky,The Lesser Harm,Oracle,Druid,0,not a natural roll,AssassinCoinTheLesserHarmCritical1
+Suffix,Enemy Critical Hit Chance against you is Unlucky / Damage of Enemies Hitting you is Unlucky,The Lesser Harm,Oracle,Druid,0,not a natural roll,AssassinCoinTheLesserHarmDamage1
+Suffix,"Attribute Passive Skills can instead grant 5% increased Damage / Attribute Passive Skills can instead grant 5% increased Armour, Evasion and Energy Shield / Attribute Passive Skills can instead grant 5% increased Cost Efficiency",Traveller's Wisdom,Pathfinder,Ranger,0,not a natural roll,AssassinCoinTravellersWisdomCostEfficiency1
+Suffix,"Attribute Passive Skills can instead grant 5% increased Damage / Attribute Passive Skills can instead grant 5% increased Armour, Evasion and Energy Shield / Attribute Passive Skills can instead grant 5% increased Cost Efficiency",Traveller's Wisdom,Pathfinder,Ranger,0,not a natural roll,AssassinCoinTravellersWisdomDamage1
+Suffix,"Attribute Passive Skills can instead grant 5% increased Damage / Attribute Passive Skills can instead grant 5% increased Armour, Evasion and Energy Shield / Attribute Passive Skills can instead grant 5% increased Cost Efficiency",Traveller's Wisdom,Pathfinder,Ranger,0,not a natural roll,AssassinCoinTravellersWisdomDefence1
+Suffix,Intimidate enemies in your Presence on kill / Parried Debuff lasts for an additional +1 second / Your Strikes are Vampirically Boosted once every 6 seconds,Weapon Mastery: Determination,Master at Arms,Duelist,0,not a natural roll,AssassinCoinWeaponMasteryDetermination3
